@@ -1,6 +1,6 @@
 """
 AI Receipt Scanner - WhatsApp-Style Chatbot
-Extracts structured data from receipts using Google Gemini 1.5 Pro Vision API
+Extracts structured data from receipts using Google Gemini 2.5 Flash Vision API
 """
 
 import streamlit as st
@@ -315,7 +315,7 @@ def analyze_receipt_with_gemini(image_data: Dict) -> Optional[Dict]:
             return {'status': 'error', 'message': 'API key not found in secrets'}
 
         genai.configure(api_key=api_key)
-        model = genai.GenerativeModel('gemini-1.5-pro')
+        model = genai.GenerativeModel('gemini-2.5-flash')
 
         image_part = {
             'mime_type': image_data['mime_type'],
@@ -462,7 +462,7 @@ def main():
     st.markdown("""
         <div class="chat-header">
             <h1>🧾 Receipt Scanner Bot</h1>
-            <p>Powered by Google Gemini 1.5 Pro</p>
+            <p>Powered by Google Gemini 2.5 Flash</p>
         </div>
     """, unsafe_allow_html=True)
 
