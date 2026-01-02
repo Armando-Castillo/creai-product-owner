@@ -1,0 +1,16 @@
+# AI Receipt Scanner Dependencies
+
+# Web Framework
+streamlit>=1.30.0
+
+# Google Gemini API
+google-generativeai>=0.3.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# PDF Handling
+pypdf>=3.17.0
+
+# Data Manipulation
+pandas>=2.0.0
